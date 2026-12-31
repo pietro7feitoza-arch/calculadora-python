@@ -1,3 +1,4 @@
+
 try:
     n1 = float(input('Digite um número: ').replace(',','.'))
     op = input('Digite um operador (+,-,*,/): ').strip()
@@ -18,4 +19,4 @@ else:
             else:
                 print('O resultado da divisão: {}'.format(n1 / n2))
         case _:
-                print('Operador inválido')
+            print('Operador inválido')
